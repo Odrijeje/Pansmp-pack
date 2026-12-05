@@ -1,0 +1,190 @@
+{
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "loader": {
+    "type": "neoforge",
+    "version": "21.1.265"
+  },
+  "files": [
+    {
+      "path": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2"
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657"
+    },
+    {
+      "path": "mods/Terrabnormals-v1.3.0 - 1.21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/Terrabnormals-v1.3.0%20-%201.21.1.jar",
+      "sha1": "cb3582c3abf29442ee261fb60eff394f6a9292e7"
+    },
+    {
+      "path": "mods/Terralith_1.21.x_v2.6.2.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/Terralith_1.21.x_v2.6.2.jar",
+      "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224"
+    },
+    {
+      "path": "mods/alexsmobs-1.22.17.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/alexsmobs-1.22.17.jar",
+      "sha1": "5070e8070f60650d773bfd9f1d031496f8f50259"
+    },
+    {
+      "path": "mods/atmospheric-1.21.1-7.0.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/atmospheric-1.21.1-7.0.1.jar",
+      "sha1": "522bbf4f8e0dcb1754c464e66ab301d8235ea315"
+    },
+    {
+      "path": "mods/autumnity-1.21.1-6.0.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/autumnity-1.21.1-6.0.1.jar",
+      "sha1": "3863fa0d77f89955b04ecaad9a3a9c91f76937d8"
+    },
+    {
+      "path": "mods/backpacked-neoforge-1.21.1-3.0.5.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/backpacked-neoforge-1.21.1-3.0.5.jar",
+      "sha1": "5c610383fc803d62825a2111e16ea01680bf25d9"
+    },
+    {
+      "path": "mods/beautify-neoforge-1.21.1-2.0.2.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/beautify-neoforge-1.21.1-2.0.2.jar",
+      "sha1": "936dc981f243c4606376ba7d6f03798e0b5a6871"
+    },
+    {
+      "path": "mods/better-clouds-1.13.11+1.21.1-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/better-clouds-1.13.11%2B1.21.1-neoforge.jar",
+      "sha1": "949fa76046ac2303c05f9fdcda782eb22e4d3683"
+    },
+    {
+      "path": "mods/better_weaponry-3.1.2-1.21.1-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/better_weaponry-3.1.2-1.21.1-neoforge.jar",
+      "sha1": "782056736a82e10d3bc22735b6bd4a4e8b8f506f"
+    },
+    {
+      "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/bettercombat-neoforge-2.4.0%2B1.21.1.jar",
+      "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb"
+    },
+    {
+      "path": "mods/block_factorys_bosses-2.1.2-neo-1.21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/block_factorys_bosses-2.1.2-neo-1.21.1.jar",
+      "sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d"
+    },
+    {
+      "path": "mods/blueprint-1.21.1-8.2.0.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/blueprint-1.21.1-8.2.0.jar",
+      "sha1": "b947d5faef872a3f4c856a814c994d70f2065666"
+    },
+    {
+      "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "sha1": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f"
+    },
+    {
+      "path": "mods/citadel-1.21.1-2.7.6.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/citadel-1.21.1-2.7.6.jar",
+      "sha1": "e0392370117ec16a721f8d65728944398de77607"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/cloth-config-15.0.140-neoforge.jar",
+      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+    },
+    {
+      "path": "mods/combat_roll-neoforge-2.0.6+1.21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/combat_roll-neoforge-2.0.6%2B1.21.1.jar",
+      "sha1": "8b9676996e2b49520ac29d92e6068089c5f40baa"
+    },
+    {
+      "path": "mods/culturaldelights-1.21.1-0.19.8.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/culturaldelights-1.21.1-0.19.8.jar",
+      "sha1": "e4f9fbd0476c41999a41b7defd5c4d648bd4b4df"
+    },
+    {
+      "path": "mods/curios-neoforge-9.6.1-1.21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/curios-neoforge-9.6.1-1.21.1.jar",
+      "sha1": "0655348ff267e114dff016332ea7ed4527b43284"
+    },
+    {
+      "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/entity_model_features-3.3.15-1.21-neoforge.jar",
+      "sha1": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a"
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
+      "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d"
+    },
+    {
+      "path": "mods/environmental-1.21.1-5.0.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/environmental-1.21.1-5.0.1.jar",
+      "sha1": "f3b62861584a306ff50fbdaa9401728db64f7a35"
+    },
+    {
+      "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/framework-neoforge-1.21.1-0.13.11.jar",
+      "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0"
+    },
+    {
+      "path": "mods/lakefeaturefix-neoforge-1.21.1-21.0.0.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/lakefeaturefix-neoforge-1.21.1-21.0.0.jar",
+      "sha1": "a9e5135f18b6daca8dff6bbac4a87bfd367929a9"
+    },
+    {
+      "path": "mods/libjf-3.17.7-forge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/libjf-3.17.7-forge.jar",
+      "sha1": "0c7fb65f2e0d2c9e9888381df31e191d6a0e39f5"
+    },
+    {
+      "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "sha1": "88cdded5b617e19b4d2676948b5550699de23578"
+    },
+    {
+      "path": "mods/neapolitan-1.21.1-6.0.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/neapolitan-1.21.1-6.0.1.jar",
+      "sha1": "998d7e4251c51c841010ddac4c5311188e630a8d"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+      "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c"
+    },
+    {
+      "path": "mods/reforgedplaymod-1.21.1-0.3.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/reforgedplaymod-1.21.1-0.3.jar",
+      "sha1": "0e7d8794fb81756e58d8559fc3ab88abc9b6d511"
+    },
+    {
+      "path": "mods/replaymodcinematics-neoforge-1.21.1-1.1.4.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/replaymodcinematics-neoforge-1.21.1-1.1.4.jar",
+      "sha1": "5a41fffb429fdf28d09759502c6010b0152da2ba"
+    },
+    {
+      "path": "mods/royal-variations-NeoForge-_1.21.1_2.0.7.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/royal-variations-NeoForge-_1.21.1_2.0.7.jar",
+      "sha1": "ed2b44af2fe225b1beec7c7f97a5c000ea9aac85"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693"
+    },
+    {
+      "path": "mods/upgrade_aquatic-1.21.1-7.0.2.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/upgrade_aquatic-1.21.1-7.0.2.jar",
+      "sha1": "b60f38a304dd29e6c6caf187d4abb8d1d4a15845"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb"
+    }
+  ]
+}
