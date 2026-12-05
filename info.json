@@ -1,0 +1,16 @@
+{
+  "rules": [
+    "Respeta a todos los jugadores y al equipo del servidor.",
+    "No se permite el griefing ni el robo de construcciones o cofres.",
+    "No uses trucos, hacks ni mods que den ventaja injusta.",
+    "No hagas spam ni publicidad de otros servidores en el chat.",
+    "Ante cualquier duda, pregunta a un administrador."
+  ],
+  "announcements": [
+    {
+      "date": "2026-12-03",
+      "title": "¡Bienvenido a PanSMP!",
+      "text": "Aquí aparecerán las novedades del servidor, eventos y actualizaciones del pack."
+    }
+  ]
+}
