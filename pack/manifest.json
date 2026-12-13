@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -285,6 +285,11 @@
       "path": "mods/Zeta-1.1-41.jar",
       "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/Zeta-1.1-41.jar",
       "sha1": "494fda38fd83341e5b72d026e79218e61c2d9212"
+    },
+    {
+      "path": "Resourcepacks/Fluid & Foolish 1.0.1.zip",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/Resourcepacks/Fluid%20%26%20Foolish%201.0.1.zip",
+      "sha1": "45a52f5456bc56686e1587dcc182c3e4601baec8"
     }
   ]
 }
