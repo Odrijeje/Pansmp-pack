@@ -1,31 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
     "version": "21.1.265"
   },
   "files": [
-    {
-      "path": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
-      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
-      "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2"
-    },
-    {
-      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
-      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/FarmersDelight-1.21.1-1.3.4.jar",
-      "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657"
-    },
-    {
-      "path": "mods/Terrabnormals-v1.3.0 - 1.21.1.jar",
-      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/Terrabnormals-v1.3.0%20-%201.21.1.jar",
-      "sha1": "cb3582c3abf29442ee261fb60eff394f6a9292e7"
-    },
-    {
-      "path": "mods/Terralith_1.21.x_v2.6.2.jar",
-      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/Terralith_1.21.x_v2.6.2.jar",
-      "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224"
-    },
     {
       "path": "mods/alexsmobs-1.22.17.jar",
       "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/alexsmobs-1.22.17.jar",
@@ -57,14 +37,14 @@
       "sha1": "949fa76046ac2303c05f9fdcda782eb22e4d3683"
     },
     {
-      "path": "mods/better_weaponry-3.1.2-1.21.1-neoforge.jar",
-      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/better_weaponry-3.1.2-1.21.1-neoforge.jar",
-      "sha1": "782056736a82e10d3bc22735b6bd4a4e8b8f506f"
-    },
-    {
       "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
       "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/bettercombat-neoforge-2.4.0%2B1.21.1.jar",
       "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb"
+    },
+    {
+      "path": "mods/better_weaponry-3.1.2-1.21.1-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/better_weaponry-3.1.2-1.21.1-neoforge.jar",
+      "sha1": "782056736a82e10d3bc22735b6bd4a4e8b8f506f"
     },
     {
       "path": "mods/block_factorys_bosses-2.1.2-neo-1.21.1.jar",
@@ -107,6 +87,11 @@
       "sha1": "0655348ff267e114dff016332ea7ed4527b43284"
     },
     {
+      "path": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2"
+    },
+    {
       "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
       "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/entity_model_features-3.3.15-1.21-neoforge.jar",
       "sha1": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a"
@@ -120,6 +105,11 @@
       "path": "mods/environmental-1.21.1-5.0.1.jar",
       "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/environmental-1.21.1-5.0.1.jar",
       "sha1": "f3b62861584a306ff50fbdaa9401728db64f7a35"
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657"
     },
     {
       "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
@@ -175,6 +165,16 @@
       "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
       "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
       "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693"
+    },
+    {
+      "path": "mods/Terrabnormals-v1.3.0 - 1.21.1.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/Terrabnormals-v1.3.0%20-%201.21.1.jar",
+      "sha1": "cb3582c3abf29442ee261fb60eff394f6a9292e7"
+    },
+    {
+      "path": "mods/Terralith_1.21.x_v2.6.2.jar",
+      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/Terralith_1.21.x_v2.6.2.jar",
+      "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224"
     },
     {
       "path": "mods/upgrade_aquatic-1.21.1-7.0.2.jar",
