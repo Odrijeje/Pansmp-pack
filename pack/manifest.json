@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -210,11 +210,6 @@
       "path": "mods/reforgedplaymod-1.21.1-0.3.jar",
       "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/reforgedplaymod-1.21.1-0.3.jar",
       "sha1": "0e7d8794fb81756e58d8559fc3ab88abc9b6d511"
-    },
-    {
-      "path": "mods/replaymodcinematics-neoforge-1.21.1-1.1.4.jar",
-      "url": "https://odrijeje.github.io/Pansmp-pack/pack/mods/replaymodcinematics-neoforge-1.21.1-1.1.4.jar",
-      "sha1": "5a41fffb429fdf28d09759502c6010b0152da2ba"
     },
     {
       "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
